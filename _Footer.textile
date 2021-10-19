@@ -11,3 +11,4 @@ jupyter notebook>my job>feature_importances
 結論．正規化によって結果が変わる
 <pre><code>f_importance = f_importance / np.sum(f_importance) # 正規化</code></pre>
 # 正規化
+[見たサイト](https://note.nkmk.me/python-list-ndarray-dataframe-normalize-standardize/)
