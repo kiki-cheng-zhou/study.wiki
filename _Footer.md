@@ -1,1 +1,1 @@
-明日も頑張ります！！！ファイトだにゃ〜![Nya](https://images.app.goo.gl/iFGsTpGry46uLbmG9)
+明日も頑張ります！！！ファイトだにゃ〜!(https://images.app.goo.gl/iFGsTpGry46uLbmG9)
