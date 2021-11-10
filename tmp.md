@@ -17,4 +17,22 @@
 * ログイン `mysql --user=root --password`
 * ログアウト　　`exit`
 * 停止：`brew services stop mysql@5.7`
-*
+
+## workbench 実行
+### MySQLサーバーに接続
+`mysql.server start`
+### よく使うコマンド
+```
+CREATE DATABASE AAAA;#作る
+USE AAAA;　#dataベースを使う
+SHOW tables;　#作成したテーブルを見る
+DESCRIBE users;　#テーブルの構造を表示する
+SELECT * FROM users;
+INSERT INTO users(name) VALUES ('にんじゃわんこ');
+SELECT * FROM users;
+```
+　# テーブル作成
+```
+
+```
+
