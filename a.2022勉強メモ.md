@@ -5,4 +5,9 @@
 
 ### 機械学習の基本用語[リンク](https://www.eureka-moments-blog.com/entry/2018/09/15/Glossary_of_Machine_Learning)
 
-### 
+### キーワード
+マルチラベル分類
+強調フィルタリング
+MLP
+レコメンド
+マッチング
