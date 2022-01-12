@@ -12,3 +12,7 @@ MLP
 レコメンド
 マッチング
 コンテンツベースフィルタリング
+
+## マルチラベル予備
+### CML[リンク](https://qiita.com/guglilac/items/3b938bcb811245df39a2)
+Matrix Factorizationなどの手法では、userとitemをある同一の空間に埋め込み、 それらのembeddingの内積によりuserがitemを好むかどうかを表現しています。
